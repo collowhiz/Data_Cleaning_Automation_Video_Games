@@ -1,0 +1,8 @@
+logs/
+data/
+dags/
+plugins/
+**/__pycache__/
+**/*.pyc
+*:Zone.Identifier
+.env
